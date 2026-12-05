@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#f26a35" name="theme-color"/>
+<meta content="EVAW — awareness, action, and empowerment to help end violence against women." name="description"/>
+<title data-en="EVAW — End Violence Against Women" data-fil="EVAW — Wakasan ang Karahasan Laban sa Kababaihan">EVAW — End Violence Against Women</title>
+<style>
+:root{--orange:#ed6938;--orange-dark:#b94320;--cream:#fbf5ec;--paper:#fffdf9;--ink:#242321;--muted:#706b65;--line:#e9dfd3;--soft:#f5e8dc;--green:#355c4b;--shadow:0 18px 50px rgba(48,34,22,.08);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit}button{font:inherit;cursor:pointer}.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:100}
+header{position:sticky;top:0;z-index:20;background:rgba(255,253,249,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{max-width:1180px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:26px}.brand{font-weight:900;letter-spacing:.11em;text-decoration:none;font-size:1.15rem}.brand span{color:var(--orange)}.navlinks{display:flex;gap:22px;margin-left:auto}.navlinks a{text-decoration:none;font-size:.88rem;color:#4d4944}.navlinks a:hover{color:var(--orange-dark)}.navtools{display:flex;gap:8px}.smallbtn{border:1px solid var(--line);background:white;border-radius:99px;padding:8px 13px;font-weight:700;font-size:.8rem}.smallbtn:hover{border-color:var(--orange);color:var(--orange-dark)}.menu{display:none}
+main{overflow:hidden}.wrap{max-width:1180px;margin:auto;padding:0 24px}.hero{background:var(--cream);position:relative;padding:86px 0 78px}.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid #f1d8c8;border-radius:50%;right:-100px;top:-130px;box-shadow:0 0 0 42px rgba(237,105,56,.035),0 0 0 90px rgba(237,105,56,.025)}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;position:relative;z-index:1}.eyebrow{color:var(--orange-dark);font-weight:800;text-transform:uppercase;letter-spacing:.16em;font-size:.72rem}.hero h1{font-size:clamp(3.2rem,7vw,6.2rem);line-height:.98;letter-spacing:-.065em;margin:18px 0 22px;max-width:700px}.hero h1 em{font-family:Georgia,serif;font-weight:400;color:var(--orange);letter-spacing:-.07em}.lead{font-size:1.13rem;color:#625d57;max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:99px;padding:13px 21px;text-decoration:none;font-weight:800;border:1px solid transparent;transition:.2s}.btn.primary{background:var(--orange);color:white}.btn.primary:hover{background:var(--orange-dark);transform:translateY(-2px)}.btn.secondary{border-color:#d8c9ba;background:transparent}.btn.secondary:hover{border-color:var(--orange);color:var(--orange-dark)}.hero-art{min-height:390px;position:relative;display:grid;place-items:center}.sun{width:300px;height:300px;border-radius:50%;background:#f4c6a9;position:absolute}.sun:before{content:"";position:absolute;inset:25px;border:1px solid rgba(185,67,32,.35);border-radius:50%}.art-card{position:relative;background:#fffdf9;border:1px solid #f1dfd1;border-radius:24px;padding:34px 32px;width:min(100%,340px);box-shadow:var(--shadow);transform:rotate(-4deg)}.art-card .big{font:italic 4.5rem/1 Georgia,serif;color:var(--orange);display:block}.art-card strong{font-size:1.3rem;line-height:1.15;display:block;margin:15px 0}.art-card p{color:var(--muted);font-size:.9rem;margin:0}.orbit{position:absolute;right:2%;top:12%;background:var(--green);color:white;border-radius:50%;width:94px;height:94px;display:grid;place-items:center;text-align:center;font-size:.72rem;font-weight:800;line-height:1.2;transform:rotate(9deg)}
+.ticker{background:var(--orange);color:white;padding:13px 0;text-align:center;font-size:.76rem;font-weight:900;letter-spacing:.19em;text-transform:uppercase}
+section{padding:86px 0}.section-head{max-width:680px;margin-bottom:38px}.section-head h2{font-size:clamp(2.2rem,4vw,3.4rem);line-height:1.05;letter-spacing:-.05em;margin:12px 0}.section-head p{color:var(--muted);margin:0}.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}.pullquote{font:italic clamp(1.7rem,3vw,2.6rem)/1.25 Georgia,serif;color:var(--orange-dark);border-left:3px solid var(--orange);padding-left:25px;margin:0}.copy p{color:var(--muted);margin-top:0}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.info-card{border:1px solid var(--line);border-radius:18px;padding:24px;background:white;min-height:220px}.info-card .num{color:var(--orange);font-weight:900;font-size:.78rem;letter-spacing:.1em}.info-card h3{margin:18px 0 8px;font-size:1.18rem}.info-card p{color:var(--muted);font-size:.91rem;margin:0}
+.soft-section{background:var(--cream)}.law-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.law{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:28px}.law .tag{font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;color:var(--orange-dark);font-weight:900}.law h3{font-size:1.45rem;margin:10px 0}.law p{color:var(--muted)}.law a{font-weight:800;color:var(--orange-dark);text-decoration-thickness:1px;text-underline-offset:4px}
+.help-band{background:var(--ink);color:white;border-radius:26px;padding:34px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;margin-bottom:28px}.help-band p{color:#d3cbc2;margin:4px 0 0}.hotline{font-size:2rem;font-weight:900;letter-spacing:-.04em;white-space:nowrap}.hotline a{color:#ff986c;text-decoration:none}.directory{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.org{border:1px solid var(--line);border-radius:18px;padding:23px;background:white;display:flex;flex-direction:column}.org h3{margin:0 0 8px;font-size:1.12rem}.org p{color:var(--muted);font-size:.9rem;margin:0 0 18px;flex:1}.org a{color:var(--orange-dark);font-weight:800;text-decoration:none;font-size:.88rem}.org a:hover{text-decoration:underline}
+.sdg-layout{display:grid;grid-template-columns:1fr 1.25fr;gap:32px;align-items:start}.sdg-list{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.sdg{border:1px solid var(--line);background:white;border-radius:13px;padding:13px 10px;text-align:left;min-height:84px;transition:.18s}.sdg:hover,.sdg.active{border-color:var(--orange);background:#fff4ed;transform:translateY(-2px)}.sdg b{display:block;font-size:.75rem;color:var(--orange-dark)}.sdg span{font-size:.83rem;font-weight:800;line-height:1.2;display:block;margin-top:5px}.sdg-detail{background:var(--cream);border-radius:22px;padding:32px;min-height:270px}.sdg-detail .num{font-size:.75rem;letter-spacing:.14em;color:var(--orange-dark);font-weight:900}.sdg-detail h3{font-size:2rem;letter-spacing:-.04em;margin:12px 0}.sdg-detail p{color:var(--muted)}.sdg-detail .actionline{font-weight:800;color:var(--green)}
+.note{border-left:3px solid var(--orange);padding:14px 18px;background:#fff8f3;color:#63574e;font-size:.9rem;margin-top:24px}
+footer{background:#211f1d;color:#f8f2eb;padding:48px 0 28px}.footgrid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px}.footgrid p{color:#bfb7af;max-width:520px}.footlinks{display:flex;gap:18px;flex-wrap:wrap;align-content:start}.footlinks a{color:#f8b08d;text-decoration:none;font-size:.9rem}.copyright{border-top:1px solid #48423d;margin-top:32px;padding-top:20px;color:#a9a098;font-size:.78rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.quick-exit{position:fixed;right:18px;bottom:18px;z-index:30;background:#fff;border:2px solid var(--orange);color:var(--orange-dark);border-radius:99px;padding:11px 16px;font-weight:900;box-shadow:0 6px 25px #0002}.quick-exit:hover{background:var(--orange);color:white}
+[hidden]{display:none!important}
+@media(max-width:1100px){.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:var(--paper);padding:20px 24px;border-bottom:1px solid var(--line);flex-direction:column}.navlinks.open{display:flex}.menu{display:inline-flex}.hero-grid{grid-template-columns:1fr;gap:20px}.hero-art{min-height:300px}.hero{padding:62px 0}.cards{grid-template-columns:repeat(2,1fr)}.directory{grid-template-columns:repeat(2,1fr)}.sdg-layout{grid-template-columns:1fr}.hero:after{opacity:.5}}
+@media(max-width:600px){.wrap{padding:0 18px}.nav{padding:12px 18px;gap:10px}.brand{margin-right:auto}.navtools{gap:5px}.smallbtn{padding:7px 10px}.hero h1{font-size:3.35rem}.hero-art{min-height:270px}.sun{width:230px;height:230px}.art-card{width:270px;padding:25px}.art-card .big{font-size:3.5rem}.orbit{right:0;top:0;width:75px;height:75px}.intro-grid,.law-grid,.footgrid{grid-template-columns:1fr;gap:24px}.cards,.directory{grid-template-columns:1fr}.info-card{min-height:0}.help-band{grid-template-columns:1fr;padding:25px}.hotline{font-size:1.7rem}.sdg-list{grid-template-columns:repeat(2,1fr)}section{padding:64px 0}.section-head{margin-bottom:28px}.copyright{display:block}.copyright span{display:block;margin-top:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Editorial refinements: warmer paper, sharper geometry, and less template-like repetition */
+:root{--orange:#d85f32;--orange-dark:#98401f;--cream:#f5eee4;--paper:#fffefa;--ink:#25221f;--muted:#716a62;--line:#ded4c8;--soft:#f1e7dc;--radius:10px;--shadow:0 12px 32px rgba(48,34,22,.06)}
+body{font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.72}
+button,.nav,.eyebrow,.ticker,.btn,.smallbtn,.quick-exit,.info-card .num,.law .tag,.org a,.sdg b,.sdg span,footer{font-family:Arial,Helvetica,sans-serif}
+.nav{padding-top:17px;padding-bottom:17px}.brand{letter-spacing:.07em}
+.hero{padding:78px 0 68px;background:#f3eadf}
+.hero:after{width:360px;height:360px;right:-80px;top:-110px;border-color:#e7c9b5;box-shadow:0 0 0 28px rgba(216,95,50,.035)}
+.hero-grid{gap:42px}.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.055em;line-height:1.01}
+.hero h1 em{font-style:italic}.lead{font-family:Arial,Helvetica,sans-serif;font-size:1.02rem;line-height:1.75}
+.btn{border-radius:5px}.btn.primary{background:#c9572d}.btn.secondary{border-color:#b9aa9b}
+.hero-art{min-height:350px}.sun{width:260px;height:260px;background:#eac0a5}.sun:before{inset:17px;border-style:dashed}
+.art-card{border-radius:5px;box-shadow:8px 10px 0 #d9c5b4;transform:rotate(-2deg);border-color:#e4d4c5}
+.art-card .big{font-size:4rem}.orbit{border-radius:4px;transform:rotate(4deg);width:86px;height:76px}
+.ticker{text-transform:none;letter-spacing:.04em;font-size:.9rem;font-weight:700;padding:15px 0}
+section{padding:78px 0}.section-head h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.035em}
+.section-head p,.copy p,.info-card p,.law p,.org p,.sdg-detail p{font-family:Arial,Helvetica,sans-serif;line-height:1.7}
+.pullquote{font-weight:400}
+.cards{grid-template-columns:repeat(2,1fr);gap:0 26px;border-top:1px solid var(--line)}
+.info-card{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:23px 8px 24px 0;min-height:180px;background:transparent}
+.info-card h3{font-family:Georgia,"Times New Roman",serif;font-size:1.35rem;font-weight:500}
+.info-card .num{font-size:.7rem;letter-spacing:.13em}
+.law-grid{gap:24px}.law{border-radius:5px;border:1px solid #e4d9ce;box-shadow:4px 4px 0 #eee4d9}
+.law h3,.org h3{font-family:Georgia,"Times New Roman",serif;font-weight:500}
+.help-band{border-radius:5px;background:#292522}.directory{gap:0 22px}
+.org{border:0;border-top:1px solid var(--line);border-radius:0;padding:21px 8px 22px 0;background:transparent}
+.org p{margin-bottom:12px}.org a{text-decoration:underline;text-underline-offset:3px}
+.sdg{border-radius:5px}.sdg-detail{border-radius:5px;background:#f3eadf}.sdg-detail h3{font-family:Georgia,"Times New Roman",serif;font-weight:500}
+.note{border-left-width:2px;background:#f8f1e9}
+footer{font-family:Arial,Helvetica,sans-serif}
+.quick-exit{border-radius:5px}
+.community-section{background:#292522;color:#fff;padding:72px 0}
+.community-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:60px}
+.community-kicker{display:flex;justify-content:space-between;align-items:flex-start}
+.community-kicker .eyebrow{color:#eaa17e}
+.community-mark{font:700 .8rem/1.2 Arial,sans-serif;color:#eaa17e;border:1px solid #9d7765;padding:10px 12px;transform:rotate(4deg)}
+.community-copy{max-width:760px}
+.community-copy h2{font:500 clamp(2.2rem,4vw,3.6rem)/1.08 Georgia,serif;letter-spacing:-.04em;margin:0 0 24px}
+.community-copy p{font:16px/1.8 Arial,sans-serif;color:#d8d0c8;margin:0 0 17px}
+.community-copy .community-emphasis{font-weight:700;color:#ffb18e;border-left:2px solid #d85f32;padding-left:18px;margin-top:25px}
+@media(max-width:900px){.community-grid{grid-template-columns:1fr;gap:24px}.community-kicker{max-width:180px}}
+@media(max-width:600px){.cards{grid-template-columns:1fr}.info-card{min-height:0}.hero{padding:58px 0}.hero-art{min-height:250px}.sun{width:215px;height:215px}.community-section{padding:58px 0}}
+
+
+/* EVAW editorial direction v3 */
+:root{--orange:#c65b32;--orange-dark:#914126;--cream:#f4eee5;--paper:#fffdf9;--ink:#282521;--muted:#68635d;--line:#d9d0c6;--soft:#eee4d9;--radius:4px;--shadow:none}
+body{font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.72;background:var(--paper)}
+h1,h2,h3,.hero-note-quote,.pullquote,.community-copy h2{font-family:Georgia,"Times New Roman",serif}
+header{backdrop-filter:none;background:var(--paper)}
+.brand{font-family:Arial,Helvetica,sans-serif;letter-spacing:.08em}
+.navlinks{gap:18px}.navlinks a{font-size:.82rem}
+.smallbtn,.btn,.quick-exit{border-radius:3px}
+.hero{background:#f1e9df;padding:82px 0 74px}
+.hero:after{display:none}
+.hero-grid{grid-template-columns:1.1fr .72fr;gap:9vw}
+.hero h1{font-family:Georgia,serif;font-size:clamp(3.3rem,6.6vw,6rem);font-weight:500;letter-spacing:-.055em;line-height:.99}
+.hero h1 em{color:#a74a2a}
+.lead{font-family:Arial,Helvetica,sans-serif;font-size:1.04rem;line-height:1.8;color:#514c46}
+.btn{font-size:.88rem;padding:12px 17px}
+.btn.primary{background:#a94b2c}.btn.primary:hover{background:#80391f}
+.hero-note{background:#292622;color:#fff;padding:27px 28px 23px;min-height:290px;display:flex;flex-direction:column;justify-content:space-between;border-left:5px solid #c65b32}
+.hero-note-top,.hero-note-bottom{display:flex;justify-content:space-between;gap:15px;font:700 .65rem/1.4 Arial,sans-serif;letter-spacing:.1em;color:#c9bdb1}
+.hero-note-label{font:700 .72rem Arial,sans-serif;text-transform:uppercase;letter-spacing:.14em;color:#e69a76;margin:26px 0 10px}
+.hero-note-quote{font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.15;letter-spacing:-.035em;margin:0;max-width:360px}
+.hero-note-rule{height:1px;background:#5c5148;margin:26px 0 15px}
+.ticker{background:#e9dfd3;color:#443a32;text-transform:none;letter-spacing:.01em;font:700 .88rem Arial,sans-serif;padding:14px 20px}
+section{padding:76px 0}
+.section-head h2{font-weight:500;letter-spacing:-.035em}
+.section-head p,.copy p,.info-card p,.law p,.org p,.sdg-detail p{font-family:Arial,Helvetica,sans-serif;font-size:.95rem;line-height:1.8}
+.cards{grid-template-columns:repeat(2,1fr);gap:0 30px;border-top:1px solid var(--line)}
+.info-card{border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;padding:23px 20px 24px 0;min-height:0}
+.info-card h3{font-family:Georgia,serif;font-size:1.4rem;font-weight:500;margin:11px 0 6px}
+.info-card .num{font:700 .67rem Arial,sans-serif;letter-spacing:.12em;color:#a94b2c}
+.community-section{background:#292622}
+.community-copy h2{font-weight:500}
+.law{border-radius:3px;box-shadow:none;border-color:var(--line)}
+.help-band{border-radius:3px;border-left:5px solid #c65b32}
+.directory{grid-template-columns:repeat(2,1fr);gap:0 30px;border-top:1px solid var(--line)}
+.org{border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;padding:22px 18px 22px 0}
+.org h3{font-family:Georgia,serif;font-size:1.3rem;font-weight:500}
+.org a{text-decoration:underline;text-underline-offset:3px}
+.sdg-list{grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.sdg{border:0;border-radius:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:transparent;min-height:86px}
+.sdg:hover,.sdg.active{background:#f1e5d9;transform:none;border-color:var(--line)}
+.sdg.active{box-shadow:inset 4px 0 #c65b32}
+.sdg-detail{border-radius:3px;background:#f1e9df}
+.note{background:#f4eee5;border-left:3px solid #a94b2c}
+.numbers-section{background:#fffdf9}
+.numbers-intro{max-width:760px;margin-bottom:35px}
+.numbers-intro h2{font:500 clamp(2.3rem,4.5vw,3.8rem)/1.05 Georgia,serif;letter-spacing:-.04em;margin:13px 0 17px}
+.numbers-intro p{font: .98rem/1.8 Arial,sans-serif;color:#625d57;max-width:700px}
+.number-feature{display:grid;grid-template-columns:1.2fr .8fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.number-main{padding:30px 34px 30px 0;border-right:1px solid var(--line)}
+.number-label,.number-caption,.number-side span{display:block;font: .83rem/1.5 Arial,sans-serif;color:#625d57}
+.number-main strong{display:block;font:500 clamp(4.5rem,10vw,8rem)/.95 Georgia,serif;letter-spacing:-.07em;color:#a94b2c;margin:12px 0}
+.number-caption{font-weight:700;color:#34302c}
+.number-side{display:flex;flex-direction:column;justify-content:center;padding:20px 0 20px 36px;gap:22px}
+.number-side div+div{border-top:1px solid var(--line);padding-top:20px}
+.number-side strong{display:block;font:500 2.8rem/1 Georgia,serif;letter-spacing:-.04em;color:#34302c;margin-bottom:5px}
+.number-source{font: .75rem/1.7 Arial,sans-serif;color:#746d65;margin-top:13px}
+.number-source a{color:#914126;font-weight:700;margin-left:5px}
+footer{font-family:Arial,Helvetica,sans-serif}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:34px}.hero-note{min-height:245px}.number-feature{grid-template-columns:1fr}.number-main{border-right:0;border-bottom:1px solid var(--line);padding:25px 0}.number-side{padding:22px 0;display:grid;grid-template-columns:1fr 1fr}.number-side div+div{border-top:0;border-left:1px solid var(--line);padding:0 0 0 22px}.navlinks{gap:12px}}
+@media(max-width:600px){.hero{padding:58px 0}.hero h1{font-size:3.35rem}.hero-note{min-height:230px;padding:23px}.cards,.directory{grid-template-columns:1fr}.sdg-list{grid-template-columns:repeat(2,1fr)}section{padding:62px 0}.number-side{grid-template-columns:1fr}.number-side div+div{border-left:0;border-top:1px solid var(--line);padding:17px 0 0}.number-main strong{font-size:5rem}}
+
+
+/* SDG explorer: a small, purposeful constellation around SDG 5 */
+.sdg-explorer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin:42px auto 0;max-width:1080px}.sdg-orbit{justify-self:center}
+.sdg-orbit{position:relative;width:min(100%,500px);aspect-ratio:1/1;margin:0 auto;isolation:isolate}
+.orbit-ring{position:absolute;border:1px solid #dfd2c5;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none}
+.orbit-ring-one{width:62%;height:62%;border-style:dashed;animation:orbit-turn 90s linear infinite}
+.orbit-ring-two{width:88%;height:88%;border-color:#e9dfd5}
+@keyframes orbit-turn{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.orbit-center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:35%;aspect-ratio:1;border-radius:50%;background:#292622;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;box-shadow:0 0 0 9px #f1e9df,0 0 0 10px #d9c9bb}
+.orbit-center span{font:800 .65rem Arial,sans-serif;letter-spacing:.18em;color:#f0a27d}
+.orbit-center strong{font:500 clamp(1rem,2.3vw,1.5rem)/1.12 Georgia,serif;margin:7px 0}
+.orbit-center small{font: .62rem Arial,sans-serif;color:#c8beb4}
+.sdg-node{position:absolute;z-index:2;width:clamp(78px,10vw,104px);aspect-ratio:1;border:0;border-radius:50%;background:#fffdf9;box-shadow:0 4px 18px #30251c16,0 0 0 1px #d9d0c6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s;color:#302c28}
+.sdg-node b{font:800 1.35rem/1 Arial,sans-serif;letter-spacing:-.06em}
+.sdg-node span{font:700 .63rem/1.12 Arial,sans-serif;text-align:center}
+.sdg-node:hover{transform:scale(1.09);box-shadow:0 8px 25px #30251c28,0 0 0 2px #c65b32}
+.sdg-node.active{background:#c65b32;color:white;box-shadow:0 0 0 5px #f1d7c9,0 8px 24px #30251c20;transform:scale(1.08)}
+.node-5{left:50%;top:50%;transform:translate(-50%,-50%);width:clamp(92px,12vw,120px);z-index:4;background:#c65b32;color:#fff}
+.node-5:hover,.node-5.active{transform:translate(-50%,-50%) scale(1.08)}
+.node-3{left:50%;top:0;transform:translate(-50%,-8%)}
+.node-4{right:8%;top:16%}
+.node-8{right:8%;bottom:16%}
+.node-10{left:50%;bottom:0;transform:translate(-50%,8%)}
+.node-16{left:8%;bottom:16%}
+.node-17{left:8%;top:16%}
+.node-3:hover,.node-4:hover,.node-8:hover,.node-10:hover,.node-16:hover,.node-17:hover{transform:scale(1.09)}
+.node-3.active,.node-4.active,.node-8.active,.node-10.active,.node-16.active,.node-17.active{transform:scale(1.08)}
+.sdg-detail{background:#f1e9df;border-radius:4px;padding:clamp(25px,4vw,40px);min-height:300px;border-left:4px solid #c65b32}
+.sdg-detail .num{font:800 .7rem Arial,sans-serif;letter-spacing:.13em;color:#984126}
+.sdg-detail h3{font:500 clamp(1.8rem,3.2vw,2.5rem)/1.08 Georgia,serif;letter-spacing:-.04em;margin:14px 0}
+.sdg-detail p{font: .96rem/1.8 Arial,sans-serif;color:#625d57}
+.sdg-detail .actionline{font-weight:700;color:#914126}
+.sdg-hint{border-top:1px solid #d9cfc4;padding-top:14px;margin-top:20px;font: .75rem/1.5 Arial,sans-serif;color:#766e65}
+@media(max-width:850px){.sdg-explorer{grid-template-columns:1fr;gap:25px}.sdg-orbit{width:min(100%,430px)}.sdg-detail{min-height:0}}
+@media(max-width:480px){.sdg-orbit{width:100%;max-width:350px;margin-inline:auto}.sdg-node{width:76px}.sdg-node b{font-size:1.15rem}.sdg-node span{font-size:.57rem}.node-5{width:90px}.orbit-center{width:34%}.orbit-center strong{font-size:1rem}.orbit-center small{font-size:.55rem}}
+@media(prefers-reduced-motion:reduce){.orbit-ring-one{animation:none}.sdg-node{transition:none}}
+
+/* Final editorial pass: quieter labels, less card-like repetition, clearer reading rhythm. */
+.hero h1{max-width:760px}
+.hero-note{max-width:390px;justify-self:end}
+.hero-note-quote{font-size:clamp(1.55rem,2.6vw,2.25rem);max-width:330px}
+.ticker{text-align:left;padding-left:max(24px,calc((100vw - 1132px)/2));padding-right:24px;line-height:1.55}
+.pullquote{font-style:normal;font-size:clamp(1.45rem,2.5vw,2.15rem);line-height:1.3;color:#51463d;border-left:2px solid #a94b2c}
+.info-card:nth-child(2){padding-left:18px;border-left:1px solid var(--line)}
+.info-card:nth-child(4){padding-left:18px;border-left:1px solid var(--line)}
+.community-mark{font-size:.68rem;letter-spacing:.08em}
+@media(max-width:600px){.ticker{padding-left:18px;padding-right:18px}.info-card:nth-child(2),.info-card:nth-child(4){padding-left:0;border-left:0}}
+
+
+/* EVAW orange identity + illustrated awareness panels */
+:root{--orange:#f05a28;--orange-dark:#a93b18;--cream:#fff0e7;--paper:#fffaf6;--line:#ead0c1;--soft:#ffe1d0}
+header{border-bottom:2px solid #f05a28}
+.brand span{color:#f05a28}
+.hero{background:linear-gradient(115deg,#fff0e7 0%,#ffe0cf 58%,#f8b18d 100%);border-bottom:8px solid #f05a28}
+.hero h1 em{color:#d94b1c}
+.hero-note{border-left-color:#f05a28;background:#282521}
+.btn.primary{background:#f05a28}.btn.primary:hover{background:#a93b18}
+.ticker{background:#f05a28;color:#fff;padding-top:17px;padding-bottom:17px;font-weight:800}
+.eyebrow{color:#b8431d}
+.section-head .eyebrow{color:#c64a20}
+.numbers-section{background:#fff1e8}
+.number-main strong{color:#e65324}
+.number-side strong{color:#b8431d}
+.community-section{border-top:8px solid #f05a28;border-bottom:8px solid #f05a28}
+.help-band{border-left:7px solid #f05a28}
+.sdg-detail{border-left-color:#f05a28}
+.sdg-node{width:clamp(78px,10vw,104px);height:auto;aspect-ratio:1;border-radius:5px;padding:0;overflow:hidden;background:#fff;box-shadow:0 5px 18px #6b321d22,0 0 0 2px #fff}
+.sdg-node img{display:block;width:100%;height:100%;object-fit:cover}
+.sdg-node b,.sdg-node span{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.sdg-node.active{background:#fff;box-shadow:0 0 0 4px #f05a28,0 8px 24px #30251c20;transform:scale(1.08)}
+.sdg-node:hover{transform:scale(1.09);box-shadow:0 0 0 3px #f05a28,0 8px 25px #30251c28}
+.node-5{width:clamp(92px,12vw,120px);background:#fff}
+.node-5:hover,.node-5.active{transform:translate(-50%,-50%) scale(1.08)}
+.node-3{left:50%;top:0;transform:translateX(-50%)}.node-10{left:50%;bottom:0;transform:translateX(-50%)}.node-4{right:5%;top:17%}.node-8{right:5%;bottom:17%}.node-16{left:5%;bottom:17%}.node-17{left:5%;top:17%}
+.node-3:hover,.node-3.active{transform:translateX(-50%) scale(1.08)}.node-10:hover,.node-10.active{transform:translateX(-50%) scale(1.08)}.node-4:hover,.node-8:hover,.node-16:hover,.node-17:hover,.node-4.active,.node-8.active,.node-16.active,.node-17.active{transform:scale(1.08)}
+.sdg-detail-top{display:flex;align-items:center;gap:18px;margin-bottom:14px}
+.sdg-detail-icon{width:84px;height:84px;object-fit:cover;flex:none;border-radius:3px}
+.violence-visual{background:#fff0e7;border-top:1px solid #f3c7b1;border-bottom:1px solid #f3c7b1}
+.violence-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.violence-card{background:#fffaf6;border:1px solid #edcbb9;border-top:5px solid #f05a28;padding:14px;min-width:0}
+.violence-card svg{display:none}.violence-photo{width:100%;height:205px;object-fit:cover;display:block;margin-bottom:15px;background:#f8dfd1}
+.violence-card h3{font:500 1.28rem/1.15 Georgia,serif;margin:8px 0}
+.violence-card p{font:.88rem/1.65 Arial,sans-serif;color:#635a53;margin:0}
+.violence-card .visual-label{font:800 .65rem Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#b8431d}
+.illustration-note{font:.78rem/1.6 Arial,sans-serif;color:#76665c;margin-top:20px;max-width:780px}.photo-credit{display:block;margin-top:12px;font: .68rem/1.5 Arial,sans-serif;color:#8a7569}.photo-credit a{color:#a94320;font-weight:700}
+.sdg-credit{font:.72rem/1.6 Arial,sans-serif;color:#77685f;margin-top:18px}
+.sdg-credit a{color:#a94320;font-weight:700}
+@media(max-width:850px){.violence-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.violence-grid{grid-template-columns:1fr 1fr;gap:9px}.violence-card{padding:10px}.violence-card h3{font-size:1.08rem}.violence-card p{font-size:.8rem}.violence-photo{height:150px}.sdg-detail-icon{width:66px;height:66px}.sdg-node{width:72px}.node-5{width:88px}}
+@media(max-width:390px){.violence-grid{grid-template-columns:1fr}}
+
+
+/* Stronger orange palette — color-only refinement */
+:root{
+  --orange:#ed5b24;
+  --orange-dark:#a83b16;
+  --cream:#fff0e5;
+  --paper:#fffaf5;
+  --ink:#25221f;
+  --muted:#6f625a;
+  --line:#ead3c3;
+  --soft:#ffe3d1;
+}
+body{background:var(--paper)}
+header{background:rgba(255,250,245,.96);border-bottom-color:#e9c7b0}
+.navlinks a:hover{color:var(--orange-dark)}
+.smallbtn:hover{border-color:var(--orange);color:var(--orange-dark)}
+.hero{background:#ffeadb}
+.hero:after{
+  border-color:#efb18f;
+  box-shadow:0 0 0 28px rgba(237,91,36,.075),0 0 0 78px rgba(237,91,36,.045)
+}
+.eyebrow{color:var(--orange-dark)}
+.hero h1 em,.art-card .big{color:var(--orange)}
+.btn.primary{background:#e95a24}
+.btn.primary:hover{background:#ad3e18}
+.btn.secondary:hover{border-color:var(--orange);color:var(--orange-dark)}
+.sun{background:#f5b58f}
+.sun:before{border-color:rgba(168,59,22,.45)}
+.art-card{border-color:#efc7ae}
+.orbit{background:#a94320}
+.ticker{background:#e95a24}
+.pullquote{color:#a83b16;border-left-color:#ed5b24}
+.info-card .num{color:#d94d1b}
+.soft-section{background:#fff0e5}
+.law{border-color:#edcfbb}
+.law .tag,.law a,.org a{color:#a83b16}
+.help-band{background:#292522}
+.hotline a{color:#ff9a6b}
+.sdg:hover,.sdg.active{border-color:#ed5b24;background:#ffeadb}
+.sdg b,.sdg-detail .num{color:#a83b16}
+.sdg-detail{background:#fff0e5}
+.sdg-detail .actionline{color:#355c4b}
+.note{border-left-color:#ed5b24;background:#fff0e5;color:#635047}
+.footlinks a{color:#ff9a6b}
+.quick-exit{border-color:#ed5b24;color:#a83b16}
+.quick-exit:hover{background:#ed5b24;color:#fff}
+
+
+/* Floating woman silhouette — decorative, color-only brand accent */
+.floating-woman{
+  position:fixed;
+  right:24px;
+  bottom:96px;
+  z-index:8;
+  width:72px;
+  height:142px;
+  pointer-events:none;
+  opacity:.9;
+  filter:drop-shadow(0 8px 10px rgba(130,55,25,.13));
+  animation:woman-hover 4.8s ease-in-out infinite;
+}
+.floating-woman svg{display:block;width:100%;height:100%;overflow:visible}
+.floating-woman .figure{fill:#ed5b24}
+.floating-woman .accent{fill:#ff9a6b}
+@keyframes woman-hover{
+  0%,100%{transform:translateY(0) rotate(-2deg)}
+  50%{transform:translateY(-13px) rotate(2deg)}
+}
+@media(max-width:600px){
+  .floating-woman{right:12px;bottom:84px;width:52px;height:104px;opacity:.82}
+}
+@media(prefers-reduced-motion:reduce){
+  .floating-woman{animation:none}
+}
+
+</style>
+
+<style id="evaw-safe-enhancements">
+.sdg-node img { display:block !important; width:100% !important; height:100% !important; object-fit:cover !important; opacity:1 !important; visibility:visible !important; }
+.floating-woman { position:fixed; right:12px; bottom:84px; z-index:30; width:52px; height:104px; pointer-events:auto; cursor:pointer; opacity:.88; transform:translate3d(0,0,0); animation:evaw-wander 26s ease-in-out infinite alternate !important; animation-play-state:running !important; filter:drop-shadow(0 8px 10px rgba(130,55,25,.16)); }
+.floating-woman svg { display:block; width:100%; height:100%; overflow:visible; }
+.floating-woman .figure { fill:#ed5b24; } .floating-woman .accent { fill:#ff9a6b; }
+.floating-woman:hover { animation-play-state:running !important; }
+.floating-woman:focus-visible { outline:2px solid #a83b16; outline-offset:6px; border-radius:10px; }
+.woman-bubble { position:absolute; right:58px; bottom:34px; width:min(230px,68vw); padding:12px 14px; border-radius:14px; background:#fffaf5; color:#302c28; box-shadow:0 8px 28px rgba(48,37,28,.18); font:500 13px/1.45 system-ui,sans-serif; opacity:0; visibility:hidden; transform:translateY(7px); transition:opacity .2s ease, transform .2s ease, visibility .2s; }
+.woman-bubble a { display:inline-block; margin-top:7px; color:#b94720; font-weight:700; text-decoration:underline; }
+.floating-woman.is-open .woman-bubble { opacity:1; visibility:visible; transform:translateY(0); }
+@keyframes evaw-wander { 0%{transform:translate3d(0,0,0)} 24%{transform:translate3d(-9vw,-3vh,0)} 50%{transform:translate3d(-18vw,1vh,0)} 76%{transform:translate3d(-10vw,-5vh,0)} 100%{transform:translate3d(0,-2vh,0)} }
+@media(max-width:600px){ .floating-woman{width:44px;height:88px;right:8px;bottom:72px} .woman-bubble{right:48px;bottom:26px} }
+@media(prefers-reduced-motion:reduce){ .floating-woman{animation:none !important} .woman-bubble{transition:none} }
+</style>
+
+
+<style id="evaw-animation-restoration">
+/* Gentle motion for the original floating-woman illustration. */
+#floatingWoman {
+  animation: evaw-wander 19s ease-in-out infinite alternate !important;
+  will-change: transform;
+}
+#floatingWoman svg {
+  transform-origin: 50% 92%;
+  animation: evaw-sway 3.8s ease-in-out infinite;
+}
+#floatingWoman.is-reacting svg {
+  animation: evaw-tap-bounce .62s ease-out;
+}
+@keyframes evaw-wander {
+  0%   { transform: translate3d(0, 0, 0); }
+  25%  { transform: translate3d(-7vw, -2.5vh, 0); }
+  50%  { transform: translate3d(-15vw, 1vh, 0); }
+  75%  { transform: translate3d(-9vw, -3.5vh, 0); }
+  100% { transform: translate3d(-2vw, -1vh, 0); }
+}
+@keyframes evaw-sway {
+  0%,100% { transform: rotate(-2deg) translateY(0); }
+  50% { transform: rotate(2deg) translateY(-5px); }
+}
+@keyframes evaw-tap-bounce {
+  0% { transform: translateY(0) rotate(0); }
+  35% { transform: translateY(-16px) rotate(-5deg); }
+  70% { transform: translateY(2px) rotate(3deg); }
+  100% { transform: translateY(0) rotate(0); }
+}
+/* Reveal content as it enters the viewport. */
+.evaw-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1);
+}
+.evaw-reveal.evaw-visible { opacity: 1; transform: translateY(0); }
+/* Subtle feedback on the existing visual elements. */
+.sdg-node img { transition: transform .28s ease, filter .28s ease; }
+.sdg-node:hover img, .sdg-node:focus-visible img { transform: scale(1.07); filter: saturate(1.12); }
+.info-card, .law, .art-card { transition: transform .25s ease, box-shadow .25s ease; }
+.info-card:hover, .law:hover, .art-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(70,42,25,.10); }
+button, .button, .quick-exit { transition: transform .2s ease, filter .2s ease; }
+button:hover, .button:hover, .quick-exit:hover { filter: brightness(1.04); }
+@media (prefers-reduced-motion: reduce) {
+  #floatingWoman, #floatingWoman svg { animation: none !important; }
+  .evaw-reveal { opacity: 1; transform: none; transition: none; }
+  .sdg-node img, .info-card, .law, .art-card, button, .button, .quick-exit { transition: none; }
+}
+</style>
+
+<style id="evaw-design-enhancements">
+
+/* Design-only polish: navigation feedback, contact actions, and gentle depth. */
+:root{scroll-padding-top:84px}
+#evawProgress{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:linear-gradient(90deg,#f05a28,#ffb17f);z-index:22;box-shadow:0 0 10px #ed693866;transition:width .08s linear}
+header{position:sticky}
+.navlinks a{position:relative;transition:color .2s ease}
+.navlinks a:after{content:"";position:absolute;left:0;right:100%;bottom:-7px;height:2px;background:var(--orange);transition:right .24s ease}
+.navlinks a:hover:after,.navlinks a:focus-visible:after{right:0}
+.info-card,.law,.org,.violence-card,.number-main,.number-side>div,.sdg-detail{transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+.info-card:hover,.law:hover,.org:hover,.violence-card:hover,.number-side>div:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(80,43,22,.10)}
+.violence-card{overflow:hidden}
+.violence-photo{transition:transform .55s cubic-bezier(.2,.7,.2,1),filter .4s ease}
+.violence-card:hover .violence-photo{transform:scale(1.035);filter:saturate(1.06)}
+.sdg-node{transition:transform .28s ease,box-shadow .28s ease,filter .28s ease}
+.sdg-detail{transition:opacity .22s ease,transform .22s ease}
+.sdg-detail.is-changing{opacity:.45;transform:translateY(5px)}
+.copy-contact{display:inline-grid;place-items:center;vertical-align:middle;margin:0 0 0 9px;width:34px;height:34px;border:1px solid #edcbb9;border-radius:50%;background:#fffaf6;color:#a83b16;cursor:pointer;transition:background .2s ease,color .2s ease,transform .2s ease,border-color .2s ease}
+.copy-contact:hover,.copy-contact:focus-visible{background:#ed5b24;color:#fff;border-color:#ed5b24;transform:translateY(-2px)}
+.copy-contact svg{width:15px;height:15px;display:block}
+.copy-contact.is-copied{background:#355c4b;color:white;border-color:#355c4b}
+#evawBackTop{position:fixed;right:22px;bottom:24px;z-index:29;width:44px;height:44px;border:1px solid #edc7b0;border-radius:50%;background:#fffaf5;color:#a83b16;box-shadow:0 8px 24px rgba(48,37,28,.13);display:grid;place-items:center;opacity:0;visibility:hidden;transform:translateY(9px);transition:opacity .2s ease,transform .2s ease,visibility .2s,background .2s ease}
+#evawBackTop.is-visible{opacity:1;visibility:visible;transform:translateY(0)}
+#evawBackTop:hover{background:#ed5b24;color:#fff;transform:translateY(-3px)}
+#evawBackTop svg{width:19px;height:19px}
+/* Keep the existing mascot illustration; only make its travel path more noticeable. */
+#floatingWoman{animation:evaw-wander-final 23s ease-in-out infinite alternate !important;touch-action:manipulation}
+@keyframes evaw-wander-final{
+  0%{transform:translate3d(0,0,0)}
+  22%{transform:translate3d(-11vw,-2.5vh,0)}
+  48%{transform:translate3d(-27vw,1.5vh,0)}
+  73%{transform:translate3d(-17vw,-3.5vh,0)}
+  100%{transform:translate3d(-3vw,-1vh,0)}
+}
+#floatingWoman.is-open{z-index:31}
+#floatingWoman .woman-bubble{pointer-events:auto}
+@media(max-width:700px){
+  #evawBackTop{right:13px;bottom:14px;width:40px;height:40px}
+  .copy-contact{width:32px;height:32px}
+  #floatingWoman{animation-name:evaw-wander-mobile !important}
+  @keyframes evaw-wander-mobile{
+    0%{transform:translate3d(0,0,0)}
+    28%{transform:translate3d(-10vw,-2vh,0)}
+    58%{transform:translate3d(-23vw,1vh,0)}
+    82%{transform:translate3d(-13vw,-2.5vh,0)}
+    100%{transform:translate3d(-2vw,0,0)}
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  #evawProgress,.navlinks a:after,.info-card,.law,.org,.violence-card,.number-side>div,.sdg-node,.sdg-detail,.copy-contact,#evawBackTop{transition:none!important}
+  #floatingWoman{animation:none!important}
+  .violence-photo{transition:none!important}
+}
+
+</style>
+</head>
+<body>
+<a class="skip" data-en="Skip to content" data-fil="Lumaktaw sa pangunahing nilalaman" href="#main">Skip to content</a>
+<header><nav aria-label="Main navigation" class="nav">
+<a class="brand" href="#home">EVA<span>W</span></a>
+<div class="navlinks" id="navlinks">
+<a data-en="Understand" data-fil="Unawain" href="#understand">Understand</a><a data-en="The numbers" data-fil="Mga bilang" href="#the-numbers">The numbers</a><a data-en="In our communities" data-fil="Sa ating komunidad" href="#community">In our communities</a><a data-en="Know your rights" data-fil="Alamin ang iyong mga karapatan" href="#rights">Know your rights</a><a data-en="Find help" data-fil="Humingi ng tulong" href="#help">Find help</a><a data-en="The SDGs" data-fil="Ang mga SDG" href="#sdgs">The SDGs</a>
+</div>
+<div class="navtools"><button aria-label="Switch language" class="smallbtn" id="lang">FIL</button><button aria-controls="navlinks" aria-expanded="false" class="smallbtn menu" data-en="Menu" data-fil="Menu" id="menu">Menu</button></div>
+</nav></header>
+<main id="main">
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow" data-en="Awareness · Action · Empowerment" data-fil="Kamalayan · Aksyon · Pagpapalakas">Awareness · Action · Empowerment</div>
+<h1 data-en="Safety should never be &lt;em&gt;too much to ask.&lt;/em&gt;" data-fil="Hindi dapat maging labis na hiling ang &lt;em&gt;kaligtasan&lt;/em&gt;.">Safety should never be <em>too much to ask.</em></h1>
+<p class="lead" data-en="It can happen at home, at work, on the street, or through a phone screen. This page brings together clear information about abuse, Philippine laws, and places to turn when help is needed." data-fil="Maaaring mangyari ito sa tahanan, trabaho, lansangan, o sa pamamagitan ng screen ng telepono. Pinagsama-sama sa pahinang ito ang malinaw na impormasyon tungkol sa pang-aabuso, mga batas sa Pilipinas, at mga lugar na maaaring lapitan kapag kailangan ng tulong.">It can happen at home, at work, on the street, or through a phone screen. This page brings together clear information about abuse, Philippine laws, and places to turn when help is needed.</p>
+<div class="actions"><a class="btn primary" data-en="Start with the basics ↓" data-fil="Unawain ang isyu ↓" href="#understand">Start with the basics ↓</a><a class="btn secondary" data-en="Find support" data-fil="Maghanap ng suporta" href="#help">Find support</a></div></div>
+<aside aria-label="About this resource" class="hero-note">
+<div class="hero-note-top"><span data-en="PHILIPPINES" data-fil="PILIPINAS">PHILIPPINES</span><span data-en="PUBLIC RESOURCE / 01" data-fil="PAMPUBLIKONG SANGGUNIAN / 01">PUBLIC RESOURCE / 01</span></div>
+<p class="hero-note-label" data-en="A place to begin" data-fil="Dito maaaring magsimula">A place to begin</p>
+<p class="hero-note-quote" data-en="You deserve to be safe. You deserve to be heard." data-fil="Nararapat kang maging ligtas. Nararapat na pakinggan ka.">You deserve to be safe. You deserve to be heard.</p>
+<div class="hero-note-rule"></div>
+<div class="hero-note-bottom"><span data-en="Information in English and Filipino" data-fil="Impormasyon sa English at Filipino">Information in English and Filipino</span><span aria-hidden="true">↓</span></div>
+</aside>
+</div></section>
+<div class="ticker" data-en="No woman should have to endure violence. Every woman has the right to a safe and dignified life." data-fil="Walang babae ang dapat mapilitang magtiis ng karahasan. May karapatan ang bawat babae sa isang ligtas at marangal na buhay.">No woman should have to endure violence. Every woman has the right to a safe and dignified life.</div>
+<section id="understand"><div class="wrap">
+<div class="section-head"><div class="eyebrow" data-en="01 / Understanding violence" data-fil="01 / Pag-unawa sa karahasan">01 / Understanding violence</div><h2 data-en="It isn't always visible." data-fil="Hindi ito laging nakikita.">It isn't always visible.</h2><p data-en="Violence can happen in homes, relationships, workplaces, schools, public spaces, and online. It can affect a person's safety, health, choices, and independence." data-fil="Maaaring mangyari ang karahasan sa tahanan, relasyon, trabaho, paaralan, pampublikong lugar, at online. Maaari nitong maapektuhan ang kaligtasan, kalusugan, mga pasya, at kalayaan ng isang tao.">Violence can happen in homes, relationships, workplaces, schools, public spaces, and online. It can affect a person's safety, health, choices, and independence.</p></div>
+<div class="intro-grid"><blockquote class="pullquote" data-en="“Abuse does not need to leave a bruise to be taken seriously.”" data-fil="“Hindi kailangang mag-iwan ng pasa ang pang-aabuso para ito ay seryosohin.”">“Abuse does not need to leave a bruise to be taken seriously.”</blockquote><div class="copy"><p data-en="Violence is not limited to physical injuries. It can include threats, unwanted sexual attention, controlling someone’s money, or monitoring who they speak to. These acts may happen in private or in public, and they can be difficult to talk about." data-fil="Hindi lamang pisikal na pinsala ang maituturing na karahasan. Kabilang dito ang mga pagbabanta, seksuwal na atensiyong hindi ninanais, pagkontrol sa pera ng isang tao, o pagsubaybay sa mga taong kinakausap niya. Maaaring mangyari ang mga ito nang pribado o sa publiko, at maaaring mahirap itong pag-usapan.">Violence is not limited to physical injuries. It can include threats, unwanted sexual attention, controlling someone’s money, or monitoring who they speak to. These acts may happen in private or in public, and they can be difficult to talk about.</p><p data-en="If someone tells you they are being hurt, try not to question or blame them. Listen, ask what kind of help they want, and avoid sharing their story without permission. Leaving an unsafe situation can be complicated, so support should never come with pressure." data-fil="Kung may magsabi sa iyo na sinasaktan siya, sikaping huwag siyang kuwestiyunin o sisihin. Makinig, itanong kung anong tulong ang nais niya, at huwag ibahagi ang kanyang kuwento nang walang pahintulot. Maaaring maging komplikado ang pag-alis sa mapanganib na sitwasyon, kaya hindi dapat may pamimilit sa pagbibigay ng suporta.">If someone tells you they are being hurt, try not to question or blame them. Listen, ask what kind of help they want, and avoid sharing their story without permission. Leaving an unsafe situation can be complicated, so support should never come with pressure.</p></div></div>
+<div class="cards" style="margin-top:36px">
+<article class="info-card"><span class="num" data-en="01 / PHYSICAL" data-fil="01 / PISIKAL">01 / PHYSICAL</span><h3 data-en="Physical violence" data-fil="Pisikal na karahasan">Physical violence</h3><p data-en="Hitting, pushing, restraining, or any act that causes or threatens bodily harm." data-fil="Pananakit, pagtulak, pagpigil, o anumang gawaing nagdudulot o nagbabanta ng pisikal na pinsala.">Hitting, pushing, restraining, or any act that causes or threatens bodily harm.</p></article>
+<article class="info-card"><span class="num" data-en="02 / SEXUAL" data-fil="02 / SEKSUWAL">02 / SEXUAL</span><h3 data-en="Sexual violence" data-fil="Seksuwal na karahasan">Sexual violence</h3><p data-en="Any sexual act or contact without freely given consent, including coercion and harassment." data-fil="Anumang seksuwal na gawain o paghipo nang walang malayang pahintulot, kabilang ang pamimilit at harassment.">Any sexual act or contact without freely given consent, including coercion and harassment.</p></article>
+<article class="info-card"><span class="num" data-en="03 / PSYCHOLOGICAL" data-fil="03 / SIKOLOHIKAL">03 / PSYCHOLOGICAL</span><h3 data-en="Psychological abuse" data-fil="Sikolohikal na pang-aabuso">Psychological abuse</h3><p data-en="Threats, intimidation, stalking, humiliation, repeated verbal abuse, or isolation." data-fil="Mga banta, pananakot, stalking, pamamahiya, paulit-ulit na berbal na pang-aabuso, o paglayo sa mga mahal sa buhay.">Threats, intimidation, stalking, humiliation, repeated verbal abuse, or isolation.</p></article>
+<article class="info-card"><span class="num" data-en="04 / ECONOMIC" data-fil="04 / PINANSIYAL">04 / ECONOMIC</span><h3 data-en="Economic abuse" data-fil="Pinansiyal na pang-aabuso">Economic abuse</h3><p data-en="Controlling money, withholding support, or preventing someone from working or accessing resources." data-fil="Pagkontrol sa pera, pagkakait ng suporta, o pagpigil sa isang tao na magtrabaho o gumamit ng sariling yaman.">Controlling money, withholding support, or preventing someone from working or accessing resources.</p></article>
+</div>
+</div></section>
+<section class="violence-visual" id="recognize"><div class="wrap">
+<div class="section-head"><div class="eyebrow" data-en="Recognize the signs" data-fil="Kilalanin ang mga palatandaan">Recognize the signs</div><h2 data-en="Violence can look different from one situation to another." data-fil="Iba-iba ang anyo ng karahasan sa bawat sitwasyon.">Violence can look different from one situation to another.</h2><p data-en="These photographs are used as visual context for common forms of abuse and survivor support. They are stock images, not documentary evidence or depictions of identified survivors. Every experience is different, and responsibility always belongs to the person causing harm." data-fil="Ginagamit ang mga litratong ito bilang biswal na konteksto para sa mga anyo ng pang-aabuso at suporta sa mga survivor. Mga stock photo ito, hindi dokumentaryong ebidensiya o larawan ng mga natukoy na survivor. Iba-iba ang bawat karanasan, at ang pananagutan ay nasa taong nananakit.">These photographs are used as visual context for common forms of abuse and survivor support. They are stock images, not documentary evidence or depictions of identified survivors. Every experience is different, and responsibility always belongs to the person causing harm.</p></div>
+<div class="violence-grid">
+<article class="violence-card"><img alt="A woman receiving support during a distressing situation" class="violence-photo" loading="lazy" src="https://images.pexels.com/photos/3958458/pexels-photo-3958458.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900"/><span class="visual-label" data-en="01 / Physical" data-fil="01 / Pisikal">01 / Physical</span><h3 data-en="Physical harm" data-fil="Pisikal na pananakit">Physical harm</h3><p data-en="Hitting, pushing, restraining, or using force to hurt or intimidate someone." data-fil="Pananakit, pagtulak, pagpigil, o paggamit ng puwersa upang manakit o manakot.">Hitting, pushing, restraining, or using force to hurt or intimidate someone.</p><small class="photo-credit">Photo: <a href="https://www.pexels.com/photo/young-woman-crying-on-floor-3958458/" rel="noopener" target="_blank">Polina Zimmerman / Pexels</a></small></article>
+<article class="violence-card"><img alt="A woman showing signs of emotional distress" class="violence-photo" loading="lazy" src="https://images.pexels.com/photos/31048773/pexels-photo-31048773.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900"/><span class="visual-label" data-en="02 / Psychological" data-fil="02 / Sikolohikal">02 / Psychological</span><h3 data-en="Control and intimidation" data-fil="Pagkontrol at pananakot">Control and intimidation</h3><p data-en="Threats, humiliation, isolation, stalking, or constantly monitoring someone’s messages and movements." data-fil="Mga banta, pamamahiya, paghihiwalay, stalking, o palaging pagsubaybay sa mensahe at kilos ng isang tao.">Threats, humiliation, isolation, stalking, or constantly monitoring someone’s messages and movements.</p><small class="photo-credit">Photo: <a href="https://www.pexels.com/photo/emotional-woman-sitting-indoors-in-distress-31048773/" rel="noopener" target="_blank">Minh Tran / Pexels</a></small></article>
+<article class="violence-card"><img alt="Two women in a counseling conversation" class="violence-photo" loading="lazy" src="https://images.pexels.com/photos/6255603/pexels-photo-6255603.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900"/><span class="visual-label" data-en="03 / Sexual" data-fil="03 / Seksuwal">03 / Sexual</span><h3 data-en="Harassment and coercion" data-fil="Harassment at pamimilit">Harassment and coercion</h3><p data-en="Unwanted sexual comments or contact, pressure, coercion, and acts without freely given consent." data-fil="Hindi ninanais na seksuwal na komento o paghipo, panggigipit, pamimilit, at mga gawaing walang malayang pahintulot.">Unwanted sexual comments or contact, pressure, coercion, and acts without freely given consent.</p><small class="photo-credit">Photo: <a href="https://www.pexels.com/photo/woman-in-white-long-sleeves-sitting-on-gray-sofa-talking-to-person-in-white-long-sleeves-top-6255603/" rel="noopener" target="_blank">Kaboompics / Pexels</a></small></article>
+<article class="violence-card"><img alt="A woman reviewing bills and financial paperwork" class="violence-photo" loading="lazy" src="https://images.pexels.com/photos/5900089/pexels-photo-5900089.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900"/><span class="visual-label" data-en="04 / Economic" data-fil="04 / Pinansiyal">04 / Economic</span><h3 data-en="Financial control" data-fil="Pagkontrol sa pananalapi">Financial control</h3><p data-en="Taking someone’s earnings, withholding money, blocking work, or restricting access to basic needs." data-fil="Pagkuha sa kinikita ng isang tao, pagkakait ng pera, pagpigil sa pagtatrabaho, o paglilimita sa pangunahing pangangailangan.">Taking someone’s earnings, withholding money, blocking work, or restricting access to basic needs.</p><small class="photo-credit">Photo: <a href="https://www.pexels.com/photo/woman-crying-while-holding-bills-in-her-hands-5900089/" rel="noopener" target="_blank">Kaboompics / Pexels</a></small></article>
+</div><p class="illustration-note" data-en="Photos are illustrative stock images, not documentary evidence or depictions of identified survivors. Photo links and credits are provided with each image." data-fil="Mga stock photo ang mga larawan, hindi dokumentaryong ebidensiya o paglalarawan ng mga natukoy na survivor. Nakalagay ang link at credit ng bawat larawan.">Photos are illustrative stock images, not documentary evidence or depictions of identified survivors. Photo links and credits are provided with each image.</p>
+</div></section>
+<section class="numbers-section" id="the-numbers"><div class="wrap">
+<div class="numbers-intro"><div class="eyebrow" data-en="A look at the records" data-fil="Isang pagtingin sa mga tala">A look at the records</div>
+<h2 data-en="The numbers matter. So does what they leave out." data-fil="Mahalaga ang mga bilang. Mahalaga rin ang hindi nila naipapakita.">The numbers matter. So does what they leave out.</h2>
+<p data-en="Official records help show the scale of the response needed. But reported cases are not the same as the total number of people experiencing violence; many incidents are never reported." data-fil="Nakakatulong ang opisyal na tala upang makita ang lawak ng pangangailangang tugunan. Ngunit hindi katumbas ng kabuuang bilang ng nakararanas ng karahasan ang mga kasong naiuulat; maraming insidente ang hindi naiuulat.">Official records help show the scale of the response needed. But reported cases are not the same as the total number of people experiencing violence; many incidents are never reported.</p>
+</div>
+<div class="number-feature"><div class="number-main"><span class="number-label" data-en="Cases recorded by the PNP in 2025" data-fil="Mga kasong naitala ng PNP noong 2025">Cases recorded by the PNP in 2025</span><strong class="count-up" data-count="13078">13,078</strong><span class="number-caption" data-en="reported cases of violence against women" data-fil="naiulat na kaso ng karahasan laban sa kababaihan">reported cases of violence against women</span></div>
+<div class="number-side"><div><strong class="count-up" data-count="8449">8,449</strong><span data-en="reported violations of RA 9262" data-fil="naiulat na paglabag sa RA 9262">reported violations of RA 9262</span></div><div><strong class="count-up" data-count="2462">2,462</strong><span data-en="cases served by DSWD in 2025" data-fil="kasong tinulungan ng DSWD noong 2025">cases served by DSWD in 2025</span></div></div></div>
+<div class="number-source"><span data-en="Source: Philippine Statistics Authority, 2026 Fact Sheet on Violence Against Women. PNP figures are administrative reports for 2025; DSWD figures are cases served in 2025." data-fil="Pinagmulan: Philippine Statistics Authority, 2026 Fact Sheet on Violence Against Women. Mga administratibong ulat ng PNP para sa 2025 ang unang bilang; mga kasong napaglingkuran ng DSWD noong 2025 ang ikalawa.">Source: Philippine Statistics Authority, 2026 Fact Sheet on Violence Against Women. PNP figures are administrative reports for 2025; DSWD figures are cases served in 2025.</span> <a data-en="View the PSA fact sheet ↗" data-fil="Tingnan ang fact sheet ng PSA ↗" href="https://psa.gov.ph/sites/default/files/phdsd/2026-Fact-Sheet-Violence-Against-Women.pdf" rel="noopener" target="_blank">View the PSA fact sheet ↗</a></div>
+</div></section>
+<section class="community-section" id="community"><div class="wrap community-grid">
+<div class="community-kicker"><span class="eyebrow" data-en="A note on everyday life" data-fil="Sa pang-araw-araw na buhay">A note on everyday life</span><span class="community-mark">PH<br/>01</span></div>
+<div class="community-copy">
+<h2 data-en="It happens closer to home than we think." data-fil="Mas malapit ito sa atin kaysa sa inaakala natin.">It happens closer to home than we think.</h2>
+<p data-en="In the Philippines, conversations about violence can be difficult. People may worry about being judged, not being believed, or causing trouble within a family or community. Sometimes the person causing harm is someone they know and depend on." data-fil="Sa Pilipinas, hindi laging madaling pag-usapan ang karahasan. Maaaring matakot ang isang tao na husgahan, hindi paniwalaan, o pagmulan ng gulo sa pamilya o komunidad. Minsan, kakilala o taong inaasahan pa niya ang nananakit.">In the Philippines, conversations about violence can be difficult. People may worry about being judged, not being believed, or causing trouble within a family or community. Sometimes the person causing harm is someone they know and depend on.</p>
+<p data-en="That is why awareness matters beyond a campaign or a single day. A classmate who notices a pattern of harassment, a neighbour who takes a concern seriously, or a barangay desk that responds with care can all make a difference." data-fil="Kaya mahalaga ang kamalayan hindi lamang tuwing may kampanya o pagdiriwang. May magagawa ang kaklaseng nakakapansin ng paulit-ulit na harassment, kapitbahay na nakikinig, o barangay desk na maayos tumugon.">That is why awareness matters beyond a campaign or a single day. A classmate who notices a pattern of harassment, a neighbour who takes a concern seriously, or a barangay desk that responds with care can all make a difference.</p>
+<p class="community-emphasis" data-en="The first response should be simple: listen without blame, respect the person’s decisions, and help them find reliable support." data-fil="Magsimula sa simpleng paraan: makinig nang walang paninisi, igalang ang pasya ng tao, at tulungan siyang makahanap ng mapagkakatiwalaang suporta.">The first response should be simple: listen without blame, respect the person’s decisions, and help them find reliable support.</p>
+</div></div></section>
+<section class="soft-section" id="rights"><div class="wrap">
+<div class="section-head"><div class="eyebrow" data-en="02 / Know your rights" data-fil="02 / Alamin ang iyong mga karapatan">02 / Know your rights</div><h2 data-en="The law can be a pathway to protection." data-fil="Maaaring maging daan sa proteksyon ang batas.">The law can be a pathway to protection.</h2><p data-en="A plain-language introduction to two important Philippine laws. This is general information, not legal advice. A qualified lawyer or support provider can explain how the law applies to a specific situation." data-fil="Isang payak na pagpapakilala sa dalawang mahalagang batas sa Pilipinas. Pangkalahatang impormasyon ito at hindi legal na payo. Maaaring magpaliwanag ang kwalipikadong abogado o support provider kung paano naaangkop ang batas sa isang partikular na sitwasyon.">A plain-language introduction to two important Philippine laws. This is general information, not legal advice. A qualified lawyer or support provider can explain how the law applies to a specific situation.</p></div>
+<div class="law-grid">
+<article class="law"><span class="tag" data-en="Republic Act No. 9262 · 2004" data-fil="Batas Republika Blg. 9262 · 2004">Republic Act No. 9262 · 2004</span><h3 data-en="Anti-Violence Against Women and Their Children Act" data-fil="Batas Laban sa Karahasan sa Kababaihan at Kanilang mga Anak">Anti-Violence Against Women and Their Children Act</h3><p data-en="RA 9262 addresses physical, sexual, psychological, and economic abuse committed against a woman by a current or former spouse, dating or sexual partner, or a person with whom she has a common child. It provides legal remedies, including protection orders." data-fil="Tinutugunan ng RA 9262 ang pisikal, seksuwal, sikolohikal, at pinansiyal na pang-aabuso laban sa babae na ginawa ng kasalukuyan o dating asawa, karelasyon o seksuwal na partner, o taong may anak siya. Nagbibigay ito ng mga legal na remedyo, kabilang ang protection orders.">RA 9262 addresses physical, sexual, psychological, and economic abuse committed against a woman by a current or former spouse, dating or sexual partner, or a person with whom she has a common child. It provides legal remedies, including protection orders.</p><a data-en="Read the law ↗" data-fil="Basahin ang batas ↗" href="https://lawphil.net/statutes/repacts/ra2004/ra_9262_2004.html" rel="noopener" target="_blank">Read the law ↗</a></article>
+<article class="law"><span class="tag" data-en="Republic Act No. 11313 · 2019" data-fil="Batas Republika Blg. 11313 · 2019">Republic Act No. 11313 · 2019</span><h3 data-en="Safe Spaces Act" data-fil="Batas Ligtas na Espasyo">Safe Spaces Act</h3><p data-en="The Safe Spaces Act addresses gender-based sexual harassment in streets and public spaces, online, workplaces, and educational or training institutions. It covers conduct such as catcalling and certain forms of online harassment." data-fil="Tinutugunan ng Safe Spaces Act ang gender-based sexual harassment sa mga lansangan at pampublikong lugar, online, lugar ng trabaho, at mga institusyong pang-edukasyon o pagsasanay. Kabilang dito ang catcalling at ilang uri ng online harassment.">The Safe Spaces Act addresses gender-based sexual harassment in streets and public spaces, online, workplaces, and educational or training institutions. It covers conduct such as catcalling and certain forms of online harassment.</p><a data-en="Read the law ↗" data-fil="Basahin ang batas ↗" href="https://officialgazette.gov.ph/2019/03/08/republic-act-no-11313/" rel="noopener" target="_blank">Read the law ↗</a></article>
+</div></div></section>
+<section id="help"><div class="wrap">
+<div class="section-head"><div class="eyebrow" data-en="03 / Find help" data-fil="03 / Humanap ng tulong">03 / Find help</div><h2 data-en="You do not have to figure it out alone." data-fil="Hindi mo kailangang harapin ito nang mag-isa.">You do not have to figure it out alone.</h2><p data-en="If you or someone else is in immediate danger, contact emergency services. For non-emergency support, these official services can help connect people to appropriate assistance." data-fil="Kung ikaw o ang ibang tao ay nasa agarang panganib, makipag-ugnayan sa mga serbisyong pang-emergency. Para sa iba pang suporta, maaaring tumulong ang mga opisyal na serbisyong ito na iugnay ka sa angkop na tulong.">If you or someone else is in immediate danger, contact emergency services. For non-emergency support, these official services can help connect people to appropriate assistance.</p></div>
+<div class="help-band"><div><div class="eyebrow" data-en="Immediate danger" data-fil="Agarang panganib" style="color:#ffad86">Immediate danger</div><h3 data-en="National Emergency Hotline" data-fil="Pambansang Emergency Hotline" style="font-size:1.55rem;margin:6px 0">National Emergency Hotline</h3><p data-en="Call for emergency assistance in the Philippines." data-fil="Tumawag para sa agarang tulong sa Pilipinas.">Call for emergency assistance in the Philippines.</p></div><div class="hotline"><a aria-label="Call emergency hotline 911" data-en="911 ↗" data-fil="911 ↗" href="tel:911">911 ↗</a></div></div>
+<div class="directory">
+<article class="org"><h3 data-en="Philippine Commission on Women (PCW)" data-fil="Philippine Commission on Women (PCW)">Philippine Commission on Women (PCW)</h3><p data-en="Government policy and advocacy agency. Its VAW Referral Service helps victim-survivors connect with appropriate services." data-fil="Ahensiya ng pamahalaan para sa mga patakaran at adbokasiya. Tinutulungan ng VAW Referral Service nito ang mga survivor na makaugnay sa angkop na serbisyo.">Government policy and advocacy agency. Its VAW Referral Service helps victim-survivors connect with appropriate services.</p><a data-en="Official site &amp; contacts ↗" data-fil="Opisyal na website at mga contact ↗" href="https://pcw.gov.ph/connect-with-us/" rel="noopener" target="_blank">Official site &amp; contacts ↗</a><p data-en="VAW Referral: 0917-867-1907" data-fil="VAW Referral: 0917-867-1907" style="margin-top:10px;font-weight:800;color:#3e3934">VAW Referral: 0917-867-1907</p></article>
+<article class="org"><h3 data-en="PNP Women and Children Protection Center" data-fil="PNP Women and Children Protection Center">PNP Women and Children Protection Center</h3><p data-en="Police assistance and investigation for cases involving violence against women and children." data-fil="Tulong mula sa pulisya at imbestigasyon para sa mga kasong may kinalaman sa karahasan laban sa kababaihan at mga bata.">Police assistance and investigation for cases involving violence against women and children.</p><a data-en="Official website ↗" data-fil="Opisyal na website ↗" href="https://wcpc.pnp.gov.ph/" rel="noopener" target="_blank">Official website ↗</a><p data-en="Aling Pulis Text Hotline: 0919-7777-377" data-fil="Aling Pulis Text Hotline: 0919-7777-377" style="margin-top:10px;font-weight:800;color:#3e3934">Aling Pulis Text Hotline: 0919-7777-377</p></article>
+<article class="org"><h3 data-en="National Bureau of Investigation (NBI)" data-fil="National Bureau of Investigation (NBI)">National Bureau of Investigation (NBI)</h3><p data-en="The NBI's Anti-Violence Against Women and Children Division handles relevant investigations." data-fil="Ang Anti-Violence Against Women and Children Division ng NBI ang humahawak sa mga kaugnay na imbestigasyon.">The NBI's Anti-Violence Against Women and Children Division handles relevant investigations.</p><a data-en="Official website ↗" data-fil="Opisyal na website ↗" href="https://nbi.gov.ph/" rel="noopener" target="_blank">Official website ↗</a><p data-en="VAWCD: (02) 8525-6028" data-fil="VAWCD: (02) 8525-6028" style="margin-top:10px;font-weight:800;color:#3e3934">VAWCD: (02) 8525-6028</p></article>
+<article class="org"><h3 data-en="Department of Social Welfare and Development (DSWD)" data-fil="Department of Social Welfare and Development (DSWD)">Department of Social Welfare and Development (DSWD)</h3><p data-en="Government social welfare services, including crisis intervention and referrals through local offices." data-fil="Mga serbisyong panlipunan ng pamahalaan, kabilang ang crisis intervention at referral sa pamamagitan ng mga lokal na tanggapan.">Government social welfare services, including crisis intervention and referrals through local offices.</p><a data-en="Official website ↗" data-fil="Opisyal na website ↗" href="https://www.dswd.gov.ph/" rel="noopener" target="_blank">Official website ↗</a></article>
+<article class="org"><h3 data-en="Public Attorney's Office (PAO)" data-fil="Public Attorney's Office (PAO)">Public Attorney's Office (PAO)</h3><p data-en="Provides free legal assistance to qualified indigent clients, subject to its eligibility rules." data-fil="Nagbibigay ng libreng legal na tulong sa mga kwalipikadong indigent client, alinsunod sa mga tuntunin nito.">Provides free legal assistance to qualified indigent clients, subject to its eligibility rules.</p><a data-en="Official website ↗" data-fil="Opisyal na website ↗" href="https://pao.gov.ph/" rel="noopener" target="_blank">Official website ↗</a></article>
+<article class="org"><h3 data-en="Barangay VAW Desk" data-fil="Barangay VAW Desk">Barangay VAW Desk</h3><p data-en="A local entry point for assistance and referrals. Ask at your barangay hall for the designated VAW Desk." data-fil="Lokal na tanggapan na maaaring lapitan para sa tulong at referral. Magtanong sa inyong barangay hall kung saan matatagpuan ang VAW Desk.">A local entry point for assistance and referrals. Ask at your barangay hall for the designated VAW Desk.</p><a data-en="PCW help directory ↗" data-fil="Direktoryo ng tulong ng PCW ↗" href="https://pcw.gov.ph/community-forum/where-can-i-seek-help/" rel="noopener" target="_blank">PCW help directory ↗</a></article>
+</div>
+<div class="note" data-en="Contact details can change. This website is an information and referral guide only; it does not receive reports, monitor emergencies, or provide crisis response. If it is unsafe to use this device, consider reaching out from a safer device or asking a trusted person for help." data-fil="Maaaring magbago ang mga contact detail. Gabay sa impormasyon at referral lamang ang website na ito; hindi ito tumatanggap ng report, sumusubaybay sa emergency, o nagbibigay ng agarang crisis response. Kung hindi ligtas gamitin ang device na ito, subukang humingi ng tulong gamit ang mas ligtas na device o sa taong pinagkakatiwalaan.">Contact details can change. This website is an information and referral guide only; it does not receive reports, monitor emergencies, or provide crisis response. If it is unsafe to use this device, consider reaching out from a safer device or asking a trusted person for help.</div>
+</div></section>
+<section class="soft-section" id="sdgs"><div class="wrap">
+<div class="section-head"><div class="eyebrow" data-en="04 / Sustainable development goals" data-fil="04 / Mga layunin para sa napapanatiling kaunlaran">04 / Sustainable development goals</div><h2 data-en="One central goal. Six connected goals." data-fil="Isang pangunahing layunin. Anim na kaugnay na layunin.">One central goal. Six connected goals.</h2><p data-en="SDG 5 is the foundation of EVAW. These six goals connect directly to prevention, survivor support, equal opportunity, justice, and the partnerships needed to make change last. Select a goal to see how it relates." data-fil="Pundasyon ng EVAW ang SDG 5. Direktang nauugnay rito ang anim na layuning ito sa pag-iwas sa karahasan, suporta sa survivors, pantay na oportunidad, katarungan, at pagtutulungang kailangan upang magtagal ang pagbabago. Pumili ng layunin upang makita ang kaugnayan nito.">SDG 5 is the foundation of EVAW. These six goals connect directly to prevention, survivor support, equal opportunity, justice, and the partnerships needed to make change last. Select a goal to see how it relates.</p></div>
+<div class="sdg-explorer">
+<div aria-label="Select a Sustainable Development Goal" class="sdg-orbit" data-en-aria-label="Select a Sustainable Development Goal" data-fil-aria-label="Pumili ng Sustainable Development Goal" id="sdglist">
+<div class="orbit-ring orbit-ring-one"></div><div class="orbit-ring orbit-ring-two"></div>
+<button aria-label="SDG 5: Gender equality" aria-pressed="true" class="sdg-node node-5 active" data-id="5"><img alt="SDG 5: Gender equality" loading="eager" src="https://open-sdg.github.io/translations-un-sdg/assets/img/goals/en/5.png"/><b>05</b><span data-en="Gender&lt;br&gt;Equality" data-fil="Pagkakapantay-pantay&lt;br&gt;ng Kasarian">Gender<br/>Equality</span></button>
+<button aria-label="SDG 3: Good health and well-being" aria-pressed="false" class="sdg-node node-3" data-id="3"><img alt="SDG 3: Good health and well-being" loading="eager" src="https://open-sdg.github.io/translations-un-sdg/assets/img/goals/en/3.png"/><b>03</b><span data-en="Good&lt;br&gt;Health" data-fil="Mabuting&lt;br&gt;Kalusugan">Good<br/>Health</span></button>
+<button aria-label="SDG 4: Quality education" aria-pressed="false" class="sdg-node node-4" data-id="4"><img alt="SDG 4: Quality education" loading="eager" src="https://open-sdg.github.io/translations-un-sdg/assets/img/goals/en/4.png"/><b>04</b><span data-en="Quality&lt;br&gt;Education" data-fil="De-kalidad na&lt;br&gt;Edukasyon">Quality<br/>Education</span></button>
+<button aria-label="SDG 8: Decent work and economic growth" aria-pressed="false" class="sdg-node node-8" data-id="8"><img alt="SDG 8: Decent work and economic growth" loading="eager" src="https://open-sdg.github.io/translations-un-sdg/assets/img/goals/en/8.png"/><b>08</b><span data-en="Decent&lt;br&gt;Work" data-fil="Disenteng&lt;br&gt;Trabaho">Decent<br/>Work</span></button>
+<button aria-label="SDG 10: Reduced inequalities" aria-pressed="false" class="sdg-node node-10" data-id="10"><img alt="SDG 10: Reduced inequalities" loading="eager" src="https://open-sdg.github.io/translations-un-sdg/assets/img/goals/en/10.png"/><b>10</b><span data-en="Reduced&lt;br&gt;Inequalities" data-fil="Pagbawas ng&lt;br&gt;Hindi Pagkakapantay-pantay">Reduced<br/>Inequalities</span></button>
+<button aria-label="SDG 16: Peace, justice and strong institutions" aria-pressed="false" class="sdg-node node-16" data-id="16"><img alt="SDG 16: Peace, justice and strong institutions" loading="eager" src="https://open-sdg.github.io/translations-un-sdg/assets/img/goals/en/16.png"/><b>16</b><span data-en="Peace &amp;&lt;br&gt;Justice" data-fil="Kapayapaan at&lt;br&gt;Katarungan">Peace &amp;<br/>Justice</span></button>
+<button aria-label="SDG 17: Partnerships for the goals" aria-pressed="false" class="sdg-node node-17" data-id="17"><img alt="SDG 17: Partnerships for the goals" loading="eager" src="https://open-sdg.github.io/translations-un-sdg/assets/img/goals/en/17.png"/><b>17</b><span data-en="Partnerships" data-fil="Pakikipagtulungan">Partnerships</span></button>
+<div class="orbit-center"><span>EVAW</span><strong data-en="Safety&lt;br&gt;&amp; equality" data-fil="Kaligtasan&lt;br&gt;at pagkakapantay-pantay">Safety<br/>&amp; equality</strong><small data-en="The shared purpose" data-fil="Iisang layunin">The shared purpose</small></div>
+</div>
+<div aria-live="polite" class="sdg-detail"><div class="sdg-detail-top"><img alt="SDG 5 icon" class="sdg-detail-icon" id="sdgdetailicon" loading="eager" src="https://open-sdg.github.io/translations-un-sdg/assets/img/goals/en/5.png"/><span class="num" id="sdgnum">SUSTAINABLE DEVELOPMENT GOAL 05</span></div><h3 id="sdgtitle">Gender Equality</h3><p id="sdgdesc">End all forms of discrimination and violence against women and girls. Equality also means safety, autonomy, and equal participation in every part of society.</p><p class="actionline" id="sdgaction">What you can do: challenge harmful norms, support survivor-centred services, and promote equal opportunities.</p><div class="sdg-hint" data-en="Choose another goal in the diagram to explore its connection." data-fil="Pumili ng ibang layunin sa diagram upang makita ang kaugnayan nito.">Choose another goal in the diagram to explore its connection.</div></div>
+</div>
+<div class="note" data-en="These are the goals with the clearest, most direct links to EVAW. Other SDGs can still influence women's safety and equality, but are not included here because the connection is less direct." data-fil="Ito ang mga layuning may pinakamalinaw at direktang kaugnayan sa EVAW. Maaari pa ring makaapekto sa kaligtasan at pagkakapantay-pantay ng kababaihan ang ibang SDG, ngunit hindi sila isinama rito dahil hindi ganoon kadirekta ang ugnayan.">These are the goals with the clearest, most direct links to EVAW. Other SDGs can still influence women's safety and equality, but are not included here because the connection is less direct.</div>
+<p "="" class="sdg-credit" communications-material="" data-en="Official SDG icons are used in their original colours. The content of this website has not been approved by the United Nations and does not reflect its views. See the &lt;a href=" https:="" news="" rel="noopener" sustainabledevelopment="" target="_blank" www.un.org="">UN icon and branding guidelines." data-fil="Ginamit ang mga opisyal na SDG icon sa orihinal nilang mga kulay. Hindi inaprubahan ng United Nations ang nilalaman ng website na ito at hindi ito kumakatawan sa pananaw nito. Tingnan ang <a href="https://www.un.org/sustainabledevelopment/news/communications-material/" rel="noopener" target="_blank">mga alituntunin ng UN sa paggamit ng icon at branding</a>."&gt;Official SDG icons are used in their original colours. The content of this website has not been approved by the United Nations and does not reflect its views. See the <a href="https://www.un.org/sustainabledevelopment/news/communications-material/" rel="noopener" target="_blank">UN icon and branding guidelines</a>.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="footgrid"><div><a class="brand" href="#home" style="color:white">EVA<span>W</span></a><p data-en="A public-awareness and resource project dedicated to ending violence against women through education, access to information, and pathways to support." data-fil="Isang proyektong pangkamalayan at mapagkukunan ng impormasyon na naglalayong wakasan ang karahasan laban sa kababaihan sa pamamagitan ng edukasyon, impormasyon, at pag-uugnay sa suporta.">A public-awareness and resource project dedicated to ending violence against women through education, access to information, and pathways to support.</p></div><div class="footlinks"><a data-en="UN SDG 5 ↗" data-fil="UN SDG 5 ↗" href="https://www.un.org/sustainabledevelopment/gender-equality/" rel="noopener" target="_blank">UN SDG 5 ↗</a><a data-en="Philippine Commission on Women ↗" data-fil="Philippine Commission on Women ↗" href="https://pcw.gov.ph/" rel="noopener" target="_blank">Philippine Commission on Women ↗</a><a data-en="IACVAWC ↗" data-fil="IACVAWC ↗" href="https://iacvawc.gov.ph/" rel="noopener" target="_blank">IACVAWC ↗</a></div></div>
+<div class="copyright"><span data-en="© EVAW · Awareness · Action · Empowerment" data-fil="© EVAW · Kamalayan · Aksyon · Pagpapalakas">© EVAW · Awareness · Action · Empowerment</span><span data-en="Educational resource. Verify current services and seek professional advice where needed." data-fil="Pang-edukasyong sanggunian. Tiyakin ang kasalukuyang serbisyo at humingi ng propesyonal na payo kung kinakailangan.">Educational resource. Verify current services and seek professional advice where needed.</span></div></div></footer>
+<button aria-label="Quick exit" class="quick-exit" data-en="Quick exit ↗" data-fil="Mabilis na lumabas ↗" id="quickExit">Quick exit ↗</button>
+<script>
+const sdgData={
+2:["Zero Hunger","Food security, nutrition, and economic stability affect people's ability to live safely and independently.","What you can do: support inclusive food and community assistance programmes.","Walang Gutom","May kaugnayan ang seguridad sa pagkain, nutrisyon, at katatagang pinansiyal sa kakayahang mamuhay nang ligtas at may sariling pagpapasya.","Maaari mong gawin: suportahan ang mga programang pangpagkain at tulong sa komunidad na bukas para sa lahat."],
+6:["Clean Water and Sanitation","Safe water and sanitation are essential services. Their availability affects health, dignity, and safety, especially in emergencies and displacement.","What you can do: support safe, accessible water and sanitation facilities in public spaces.","Malinis na Tubig at Sanitasyon","Mahalagang serbisyo ang ligtas na tubig at sanitasyon. May epekto ang mga ito sa kalusugan, dignidad, at kaligtasan, lalo na sa panahon ng emergency o paglikas.","Maaari mong gawin: suportahan ang ligtas at madaling maabot na pasilidad ng tubig at sanitasyon."],
+7:["Affordable and Clean Energy","Reliable lighting and energy can make homes, schools, workplaces, and public facilities safer and more accessible.","What you can do: advocate for well-lit, accessible public facilities and transport areas.","Abot-kaya at Malinis na Enerhiya","Makakatulong ang maaasahang ilaw at enerhiya upang maging mas ligtas at madaling puntahan ang mga tahanan, paaralan, trabaho, at pampublikong pasilidad.","Maaari mong gawin: isulong ang maliwanag at madaling maabot na pampublikong pasilidad at hintayan ng transportasyon."],
+9:["Industry, Innovation and Infrastructure","Inclusive infrastructure and technology can improve access to information, safe transport, and essential services.","What you can do: support accessible design and technology that protects privacy and safety.","Industriya, Inobasyon at Imprastraktura","Makakatulong ang inklusibong imprastraktura at teknolohiya sa pag-access sa impormasyon, ligtas na transportasyon, at mahahalagang serbisyo.","Maaari mong gawin: suportahan ang disenyo at teknolohiyang madaling gamitin at nangangalaga sa privacy at kaligtasan."],
+12:["Responsible Consumption and Production","Responsible institutions and businesses can help prevent exploitation, discrimination, and unsafe working conditions across supply chains.","What you can do: support organisations with fair, safe, and accountable workplace practices.","Responsableng Produksyon at Pagkonsumo","Makakatulong ang responsableng institusyon at negosyo upang maiwasan ang pagsasamantala, diskriminasyon, at hindi ligtas na kondisyon sa trabaho.","Maaari mong gawin: suportahan ang mga organisasyong may patas, ligtas, at may pananagutang mga patakaran sa trabaho."],
+13:["Climate Action","Disasters and displacement can increase risks and make support harder to reach. Preparedness should account for the safety and needs of women and girls.","What you can do: include women's safety and access to services in local disaster planning.","Aksyon para sa Klima","Maaaring magpalala ng panganib at magpahirap sa pagkuha ng tulong ang mga sakuna at paglikas. Dapat isaalang-alang sa paghahanda ang kaligtasan at pangangailangan ng kababaihan at mga batang babae.","Maaari mong gawin: isama ang kaligtasan ng kababaihan at access sa serbisyo sa lokal na paghahanda sa sakuna."],
+14:["Life Below Water","Coastal livelihoods and community resilience affect safety and economic security, particularly for women in fishing communities.","What you can do: support inclusive coastal planning and livelihood programmes.","Buhay sa Ilalim ng Tubig","May epekto sa kaligtasan at kabuhayan ang katatagan ng mga pamayanang baybayin, lalo na para sa kababaihang umaasa sa pangingisda.","Maaari mong gawin: suportahan ang inklusibong pagpaplano sa baybayin at mga programang pangkabuhayan."],
+15:["Life on Land","Access to land, natural resources, and secure livelihoods can shape women's independence and resilience.","What you can do: support fair access to resources and women's participation in local environmental decisions.","Buhay sa Lupa","May epekto sa kalayaan at katatagan ng kababaihan ang access sa lupa, likas-yaman, at matatag na kabuhayan.","Maaari mong gawin: suportahan ang patas na access sa yaman at pakikilahok ng kababaihan sa mga pasyang pangkapaligiran."],
+5:["Gender Equality","End all forms of discrimination and violence against women and girls. Equality also means safety, autonomy, and equal participation in every part of society.","What you can do: challenge harmful norms, support survivor-centred services, and promote equal opportunities.","Pagkakapantay-pantay ng Kasarian","Wakasan ang lahat ng anyo ng diskriminasyon at karahasan laban sa kababaihan at mga batang babae. Kasama sa pagkakapantay-pantay ang kaligtasan, kalayaan, at pantay na pakikilahok.","Maaari mong gawin: kuwestiyunin ang mapanirang paniniwala, suportahan ang mga serbisyong inuuna ang survivor, at itaguyod ang pantay na oportunidad."],
+3:["Good Health and Well-being","Violence can cause physical and psychological harm. Prevention and access to responsive health and support services are essential to well-being.","What you can do: share reliable health resources and support access to trauma-informed care.","Mabuting Kalusugan at Kagalingan","Maaaring magdulot ng pisikal at sikolohikal na pinsala ang karahasan. Mahalaga ang pag-iwas at pag-access sa angkop na serbisyong pangkalusugan at suporta.","Maaari mong gawin: magbahagi ng mapagkakatiwalaang impormasyon at suportahan ang serbisyong may pag-unawa sa trauma."],
+4:["Quality Education","Education can challenge gender stereotypes, teach respect and consent, and help people recognize abuse and seek support.","What you can do: promote respectful, inclusive, and age-appropriate learning environments.","De-kalidad na Edukasyon","Maaaring labanan ng edukasyon ang gender stereotypes, ituro ang respeto at consent, at tulungan ang mga tao na makilala ang pang-aabuso.","Maaari mong gawin: itaguyod ang magalang, inklusibo, at angkop-sa-edad na kapaligiran sa pag-aaral."],
+10:["Reduced Inequalities","Discrimination and unequal access to resources can increase vulnerability. Inclusive services must be accessible to people facing intersecting barriers.","What you can do: listen to underrepresented communities and advocate for accessible support.","Pagbawas ng Hindi Pagkakapantay-pantay","Maaaring magpalala ng panganib ang diskriminasyon at hindi pantay na pag-access sa yaman. Dapat madaling maabot ang mga serbisyong inklusibo.","Maaari mong gawin: pakinggan ang mga komunidad na kulang sa representasyon at isulong ang madaling maabot na suporta."],
+16:["Peace, Justice and Strong Institutions","Preventing violence requires accountable institutions, access to justice, protection, and public trust.","What you can do: know reporting pathways and support institutions that respond fairly and safely.","Kapayapaan, Katarungan at Matatag na Institusyon","Kailangan ang mga institusyong may pananagutan, access sa katarungan, proteksyon, at tiwala ng publiko upang maiwasan ang karahasan.","Maaari mong gawin: alamin ang mga paraan ng pag-uulat at suportahan ang patas at ligtas na pagtugon ng mga institusyon."],
+17:["Partnerships for the Goals","Ending violence against women cannot be done by one organization alone. Government agencies, NGOs, schools, local governments, communities, and service providers need to coordinate prevention, referrals, protection, and long-term support.","What you can do: connect people with verified services and strengthen community partnerships.","Pakikipagtulungan para sa mga Layunin","Hindi kayang wakasan ng iisang organisasyon lamang ang karahasan laban sa kababaihan. Kailangang mag-ugnayan ang pamahalaan, NGOs, paaralan, lokal na pamahalaan, komunidad, at mga service provider para sa pag-iwas, referral, proteksyon, at pangmatagalang suporta.","Maaari mong gawin: iugnay ang mga tao sa beripikadong serbisyo at patatagin ang pagtutulungan sa komunidad."],
+1:["No Poverty","Economic insecurity can limit choices and make it harder to leave unsafe situations. Social protection and economic opportunity matter.","What you can do: support fair access to livelihoods, benefits, and community resources.","Walang Kahirapan","Maaaring limitahan ng kawalang-katiyakang pinansiyal ang mga pagpipilian at magpahirap sa pag-alis sa mapanganib na sitwasyon.","Maaari mong gawin: suportahan ang patas na access sa kabuhayan, benepisyo, at mapagkukunan ng komunidad."],
+8:["Decent Work and Economic Growth","Safe workplaces and economic independence help women participate fully without harassment, coercion, or discrimination.","What you can do: promote safe workplace policies and fair opportunities.","Disenteng Trabaho at Pag-unlad ng Ekonomiya","Mahalaga ang ligtas na lugar ng trabaho at kalayaang pinansiyal upang makilahok ang kababaihan nang walang harassment, pamimilit, o diskriminasyon.","Maaari mong gawin: itaguyod ang ligtas na patakaran sa trabaho at patas na oportunidad."],
+11:["Sustainable Cities and Communities","Safe transport, public spaces, and inclusive community planning help women move freely and participate in public life.","What you can do: support safer public spaces and listen to women's experiences of their communities.","Napapanatiling mga Lungsod at Komunidad","Nakatutulong ang ligtas na transportasyon, pampublikong lugar, at inklusibong pagpaplano upang malayang makakilos at makilahok ang kababaihan.","Maaari mong gawin: suportahan ang mas ligtas na pampublikong lugar at pakinggan ang karanasan ng kababaihan."]
+};
+let language="en";
+function setLanguage(lang){language=lang;document.documentElement.lang=lang;document.querySelectorAll("[data-en]").forEach(el=>{const v=el.dataset[lang];if(v!==undefined)el.innerHTML=v});document.getElementById("lang").textContent=lang==="en"?"FIL":"ENG";document.title=lang==="en"?"EVAW — End Violence Against Women":"EVAW — Wakasan ang Karahasan Laban sa Kababaihan";document.querySelector('meta[name="description"]').content=lang==="en"?"EVAW — awareness, action, and empowerment to help end violence against women.":"EVAW — kamalayan, aksyon, at pagpapalakas upang wakasan ang karahasan laban sa kababaihan.";document.getElementById("lang").setAttribute("aria-label",lang==="en"?"Switch language":"Palitan ang wika");document.getElementById("menu").textContent=lang==="en"?"Menu":"Menu";document.getElementById("menu").setAttribute("aria-label",lang==="en"?"Open navigation menu":"Buksan ang menu ng nabigasyon");document.getElementById("sdglist").setAttribute("aria-label",lang==="en"?"Select a Sustainable Development Goal":"Pumili ng Sustainable Development Goal");const id=document.querySelector(".sdg-node.active")?.dataset.id||"5";showSdg(id)}
+document.getElementById("lang").addEventListener("click",()=>setLanguage(language==="en"?"fil":"en"));
+document.getElementById("menu").addEventListener("click",()=>{const n=document.getElementById("navlinks");n.classList.toggle("open");document.getElementById("menu").setAttribute("aria-expanded",n.classList.contains("open"))});
+document.querySelectorAll(".navlinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("open")));
+function showSdg(id){document.querySelectorAll(".sdg-node").forEach(b=>{const active=b.dataset.id===id;b.classList.toggle("active",active);b.setAttribute("aria-pressed",active?"true":"false")});const detailIcon=document.getElementById("sdgdetailicon");if(detailIcon){detailIcon.src=`https://open-sdg.github.io/translations-un-sdg/assets/img/goals/en/${id}.png`;detailIcon.alt=`SDG ${id} icon`}let d=sdgData[id];if(!d){document.getElementById("sdgnum").textContent=language==="en"?"THE 17 SUSTAINABLE DEVELOPMENT GOALS":"ANG 17 SUSTAINABLE DEVELOPMENT GOALS";document.getElementById("sdgtitle").textContent=language==="en"?"A shared agenda":"Iisang adhikain";document.getElementById("sdgdesc").textContent=language==="en"?"All 17 goals are connected. Gender equality and the prevention of violence support progress in health, education, decent work, justice, strong institutions, and sustainable communities.":"Magkakaugnay ang lahat ng 17 layunin. Sinusuportahan ng pagkakapantay-pantay ng kasarian at pag-iwas sa karahasan ang pag-unlad sa kalusugan, edukasyon, disenteng trabaho, katarungan, matatag na institusyon, at napapanatiling komunidad.";document.getElementById("sdgaction").textContent=language==="en"?"Explore the goals and find one meaningful action in your community.":"Tuklasin ang mga layunin at humanap ng makabuluhang pagkilos sa inyong komunidad.";return}
+const i=language==="en"?0:3;document.getElementById("sdgnum").textContent=(language==="en"?"SUSTAINABLE DEVELOPMENT GOAL ":"LAYUNIN PARA SA NAPAPANATILING KAUNLARAN ")+String(id).padStart(2,"0");document.getElementById("sdgtitle").textContent=d[i];document.getElementById("sdgdesc").textContent=d[i+1];document.getElementById("sdgaction").textContent=d[i+2]}
+document.querySelectorAll(".sdg-node").forEach(b=>b.addEventListener("click",()=>showSdg(b.dataset.id)));
+document.getElementById("quickExit").addEventListener("click",()=>{window.location.replace("https://www.google.com/")});
+setLanguage("en");
+</script>
+
+<div class="floating-woman" id="floatingWoman" role="button" tabindex="0" aria-label="Show a support message" aria-expanded="false">
+  <svg viewBox="0 0 100 190" role="presentation" focusable="false">
+    <g class="figure">
+      <!-- Hair and head -->
+      <path d="M34 27c-2-13 6-23 17-23 12 0 20 9 19 22l-2 13H35z"/>
+      <circle cx="51" cy="27" r="13"/>
+      <path d="M38 23c-1-10 6-18 15-18 10 0 17 7 17 17-5-4-9-7-15-7-5 0-10 3-17 8z"/>
+      <path d="M39 35c-3 10-8 14-12 20-4 6-5 12-3 19 5-5 9-9 13-12l5-20z"/>
+      <!-- Neck and dress -->
+      <path d="M44 39h14v12H44z"/>
+      <path d="M38 49c-8 3-14 9-17 18l-8 28c-1 4 1 7 5 8 4 1 7-1 8-5l9-23 4 25-10 39c-1 5 2 8 7 9h29c5-1 8-4 7-9L62 100l4-25 9 23c1 4 4 6 8 5 4-1 6-4 5-8l-8-28c-3-9-9-15-17-18l-8 8-9-8z"/>
+      <!-- Legs -->
+      <path d="M34 140h14l-2 37c0 4-3 7-7 7s-6-3-6-7zM53 140h14l1 37c0 4-2 7-6 7s-7-3-7-7z"/>
+      <!-- Shoes -->
+      <path d="M33 179c-4 1-7 3-7 6h22c1-3-1-6-5-6zM55 179c-4 0-6 3-6 6h23c0-3-3-6-7-6z"/>
+    </g>
+    <circle class="accent" cx="84" cy="34" r="3"/>
+    <circle class="accent" cx="15" cy="61" r="2"/>
+  </svg>
+  <div class="woman-bubble" id="womanBubble" aria-live="polite">
+    <span data-en="You deserve to feel safe. Need support?" data-fil="Nararapat kang maging ligtas. Kailangan mo ba ng suporta?">You deserve to feel safe. Need support?</span>
+    <a data-en="Find support ↗" data-fil="Humanap ng suporta ↗" href="#help">Find support ↗</a>
+  </div>
+</div>
+
+
+<script id="evaw-woman-interaction">
+(() => {
+  const woman = document.getElementById('floatingWoman');
+  if (!woman) return;
+  const toggle = () => {
+    const open = woman.classList.toggle('is-open');
+    woman.classList.remove('is-reacting');
+    void woman.offsetWidth;
+    woman.classList.add('is-reacting');
+    woman.setAttribute('aria-expanded', String(open));
+  };
+  const figure = woman.querySelector('svg');
+  if (figure) figure.addEventListener('animationend', () => woman.classList.remove('is-reacting'));
+  woman.addEventListener('click', (event) => {
+    if (event.target.closest('a')) return;
+    toggle();
+  });
+  woman.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); toggle(); }
+    if (event.key === 'Escape') { woman.classList.remove('is-open'); woman.setAttribute('aria-expanded', 'false'); }
+  });
+})();
+
+// Animate only the three existing statistics when they enter view.
+(() => {
+  const stats = document.querySelectorAll('.count-up[data-count]');
+  if (!stats.length || !('IntersectionObserver' in window)) return;
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      observer.unobserve(el);
+      const target = Number(el.dataset.count);
+      const start = performance.now();
+      const duration = 1100;
+      const tick = (now) => {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = Math.round(target * eased).toLocaleString('en-US');
+        if (progress < 1) requestAnimationFrame(tick);
+        else el.textContent = target.toLocaleString('en-US');
+      };
+      requestAnimationFrame(tick);
+    });
+  }, { threshold: 0.35 });
+  stats.forEach((el) => observer.observe(el));
+})();
+</script>
+
+
+<script id="evaw-scroll-reveal">
+(() => {
+  const targets = document.querySelectorAll('main section, .info-card, .law, .art-card, .number-feature, .sdg-explorer');
+  if (!targets.length || !('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  targets.forEach((el) => el.classList.add('evaw-reveal'));
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('evaw-visible');
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.12 });
+  targets.forEach((el) => observer.observe(el));
+})();
+</script>
+
+<script id="evaw-design-enhancements-js">
+
+/* Progressive enhancement: all controls use information already on the page. */
+(() => {
+  const ready = () => {
+    const header = document.querySelector('header');
+    if (header && !document.getElementById('evawProgress')) {
+      const progress = document.createElement('div');
+      progress.id = 'evawProgress';
+      progress.setAttribute('aria-hidden', 'true');
+      header.appendChild(progress);
+    }
+
+    if (!document.getElementById('evawBackTop')) {
+      const top = document.createElement('button');
+      top.id = 'evawBackTop';
+      top.type = 'button';
+      top.setAttribute('aria-label', 'Back to top');
+      top.title = 'Back to top';
+      top.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7M12 19V5"/></svg>';
+      document.body.appendChild(top);
+      top.addEventListener('click', () => window.scrollTo({top:0, behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+    }
+
+    const copyIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>';
+    const addCopyButton = (anchor, number) => {
+      if (!anchor || anchor.parentElement.querySelector('.copy-contact')) return;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'copy-contact';
+      button.innerHTML = copyIcon;
+      button.dataset.copy = number;
+      button.setAttribute('aria-label', 'Copy contact number ' + number);
+      button.title = 'Copy number';
+      anchor.insertAdjacentElement('afterend', button);
+    };
+
+    const emergency = document.querySelector('.hotline a[href^="tel:"]');
+    if (emergency) addCopyButton(emergency, emergency.getAttribute('href').replace(/^tel:/i,''));
+    document.querySelectorAll('.org p').forEach((paragraph) => {
+      const match = paragraph.textContent.match(/(?:\+?\d[\d\s().-]{6,}\d)/);
+      if (match) addCopyButton(paragraph, match[0].trim().replace(/\s+/g,' '));
+    });
+
+    document.querySelectorAll('.copy-contact').forEach((button) => {
+      if (button.dataset.bound === 'true') return;
+      button.dataset.bound = 'true';
+      button.addEventListener('click', async () => {
+        const value = button.dataset.copy || '';
+        let copied = false;
+        try {
+          if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(value);
+            copied = true;
+          }
+        } catch (_) {}
+        if (!copied) {
+          const field = document.createElement('textarea');
+          field.value = value;
+          field.setAttribute('readonly','');
+          field.style.position='fixed'; field.style.opacity='0'; field.style.pointerEvents='none';
+          document.body.appendChild(field); field.select();
+          try { copied = document.execCommand('copy'); } catch (_) {}
+          field.remove();
+        }
+        if (copied) {
+          button.classList.add('is-copied');
+          button.title = 'Copied';
+          button.setAttribute('aria-label','Copied contact number ' + value);
+          window.setTimeout(() => {
+            button.classList.remove('is-copied');
+            button.title = 'Copy number';
+            button.setAttribute('aria-label','Copy contact number ' + value);
+          }, 1400);
+        }
+      });
+    });
+
+    const updateScrollUI = () => {
+      const root = document.documentElement;
+      const max = root.scrollHeight - root.clientHeight;
+      const amount = max > 0 ? (root.scrollTop / max) * 100 : 0;
+      const progress = document.getElementById('evawProgress');
+      const back = document.getElementById('evawBackTop');
+      if (progress) progress.style.width = Math.min(100, Math.max(0, amount)) + '%';
+      if (back) back.classList.toggle('is-visible', root.scrollTop > 420);
+    };
+    let queued = false;
+    window.addEventListener('scroll', () => {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(() => { updateScrollUI(); queued = false; });
+    }, {passive:true});
+    window.addEventListener('resize', updateScrollUI, {passive:true});
+    updateScrollUI();
+
+    // Small reveal motions on existing cards only; no new copy or sections.
+    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const items = document.querySelectorAll('.violence-card, .org, .number-source, .pullquote');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('evaw-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {threshold:.12});
+      items.forEach((item) => { item.classList.add('evaw-reveal'); observer.observe(item); });
+    }
+
+    // Smooth visual handoff when the visitor selects a different SDG.
+    const detail = document.querySelector('.sdg-detail');
+    if (detail) {
+      document.querySelectorAll('.sdg-node').forEach((node) => {
+        node.addEventListener('click', () => {
+          detail.classList.add('is-changing');
+          requestAnimationFrame(() => requestAnimationFrame(() => detail.classList.remove('is-changing')));
+        });
+      });
+    }
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready, {once:true});
+  else ready();
+})();
+
+</script>
+</body></html>
